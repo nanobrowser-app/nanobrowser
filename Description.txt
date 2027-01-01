@@ -1,0 +1,1 @@
+Install Nanobrowser - Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.
